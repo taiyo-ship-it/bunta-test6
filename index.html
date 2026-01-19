@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>スマホ分太 - Renpho専用</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="app" class="status-waiting">
+        <header>
+            <h1>スマホ分太 (Renpho専用版)</h1>
+            <button id="connectBtn">体重計に接続</button>
+        </header>
+
+        <main>
+            <div id="logContainer">
+                <p class="log-label">動作ステータス:</p>
+                <div id="statusLog">待機中...</div>
+            </div>
+
+            <div class="display-area">
+                <p class="label">現在の重量</p>
+                <div id="weightDisplay">--.-- <span class="unit">kg</span></div>
+                <p class="debug-info">Raw Data: <span id="rawVal">0</span></p>
+            </div>
+
+            <div class="rank-area">
+                <p class="label">規格</p>
+                <div id="rankDisplay">--</div>
+            </div>
+            
+            <div class="settings-area">
+                <label>補正モード:</label>
+                <select id="calcMode">
+                    <option value="div20" selected>RENPHO標準 (÷20)</option>
+                    <option value="div100">その他 (÷100)</option>
+                </select>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
